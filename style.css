@@ -1,0 +1,23 @@
+.Todo{
+    background-color: brown;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    font-weight: 20px;
+}
+/* .input{
+    background-color: rgb(173, 231, 231);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    font-weight: 20px;
+
+} */
+ .extra{
+    text-decoration: line-through;
+    color: rgb(74, 74, 74);
+
+ }
